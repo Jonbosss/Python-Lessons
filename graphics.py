@@ -1,14 +1,15 @@
 import tkinter as tk
 from tkinter import ttk
 
-class Application:
+
+class Application(tk.Tk):
     def __init__(self):
-        self.root = tk.Tk()
-        self.root.title("Simple App")
-        self.root.mainloop()
+        super().__init__()
+        self.title("Simple App")
 
 
 app = Application()
+app.mainloop()
 
 # root = tk.Tk()
 # root.title("Simple App")
